@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071321">
+<title>Jarvis — Hinglish Assistant</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div><div class="overline">YOUR PERSONAL ASSISTANT</div><h1>Jarvis</h1><div class="sub">Hinglish mein baat karo</div></div>
+    <button class="round" id="settingsBtn" aria-label="Settings">⚙</button>
+  </header>
+  <main>
+    <section class="voice-panel">
+      <div class="sound-orb"><span>🎙</span></div>
+      <div id="status" class="status">Ready hoon — bolo ya type karo</div>
+      <button id="micBtn" class="mic-btn"><span>🎙</span><strong>Tap to speak</strong></button>
+      <div class="small-hint">Try: “Hello Jarvis”, “Kal 8 baje reminder lagao”, “YouTube kholo”</div>
+    </section>
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="msg bot">Hey! Main Jarvis hoon. Hinglish mein baat kar sakte ho. 😊</div>
+    </section>
+  </main>
+  <form id="composer" class="composer">
+    <input id="message" autocomplete="off" placeholder="Yahan message likho…" aria-label="Message">
+    <button aria-label="Send" type="submit">➤</button>
+  </form>
+  <nav class="quick-actions">
+    <button data-command="YouTube kholo">▶ YouTube</button>
+    <button data-command="Google kholo">⌕ Google</button>
+    <button data-command="Mere reminders dikhao">◷ Reminders</button>
+  </nav>
+</div>
+
+<dialog id="settings">
+  <form method="dialog" class="modal-head"><h2>Settings</h2><button class="round">✕</button></form>
+  <div class="setting-row"><label for="speakReplies">Jawab awaaz mein bolo</label><input id="speakReplies" type="checkbox" checked></div>
+  <div class="setting-row"><label for="continuous">App khula ho to sunte raho</label><input id="continuous" type="checkbox"></div>
+  <p class="note">Phone ki built-in voice use hogi. Background mein app band hone ke baad “Hello Jarvis” sunna normal web app mein possible nahi; iske liye native Android foreground service chahiye.</p>
+  <div class="setting-row"><label for="memoryEnabled">Chat memory save karo</label><input id="memoryEnabled" type="checkbox" checked></div>
+  <button id="saveSettings" class="primary">Save settings</button>
+  <button id="clearMemory" class="secondary">Clear saved memory</button>
+  <p class="note">Is app mein API key ya Gemini setting nahi hai. Online AI ke liye secure backend/server integration alag se chahiye; filhaal online search aur Wikipedia lookup available hain.</p>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

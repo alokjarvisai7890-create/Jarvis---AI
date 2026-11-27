@@ -1,0 +1,20 @@
+JARVIS APK - GITHUB ACTIONS BUILD
+=================================
+
+1. GitHub.com par sign in karo.
+2. New repository banao. Naam: Jarvis-Android. Public ya Private dono theek hain.
+3. Is ZIP ko apne computer par Extract karo.
+4. Extracted folder ke ANDAR ke saare files/folders (including hidden .github folder) repository ke root mein upload karo.
+   IMPORTANT: .github/workflows/build-apk.yml file bhi upload honi chahiye.
+5. GitHub par Commit changes karo.
+6. Repository ke Actions tab mein jao.
+7. "Build Jarvis APK" workflow select karo. Agar automatic run na ho, Run workflow dabao.
+8. Green check aane par workflow run kholo, neeche Artifacts mein "Jarvis-debug-APK" download karo.
+9. Downloaded artifact ZIP extract karo. Usmein app-debug.apk milega.
+10. APK Android phone mein bhejo aur install karo. Phone mein zarurat pade to browser/file manager ke liye Install unknown apps allow karo.
+
+NOTES:
+- GitHub build first run mein kuch minutes le sakta hai.
+- Agar build fail ho, Actions ke red run ka error/log share karo; uske hisaab se fix karenge.
+- Ye debug APK hai, Play Store release/signed production APK nahi.
+- Android Studio source project aur app behavior ki device testing abhi verify nahi hui hai.
